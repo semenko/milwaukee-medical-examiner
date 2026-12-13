@@ -5223,8 +5223,8 @@
             "White",
             "Black",
             "Asian/Pacific Islander",
-            "Hispanic",
             "Multi-Racial",
+            "Hispanic",
             "Native American",
             "Eastern Indian"
           ],
@@ -12416,8 +12416,8 @@
         "race": {
           "labels": [
             "White",
-            "Hispanic",
             "Asian/Pacific Islander",
+            "Hispanic",
             "Black",
             "Eastern Indian",
             "Multi-Racial"
@@ -16940,8 +16940,8 @@
             "White",
             "Black",
             "Asian/Pacific Islander",
-            "Hispanic",
-            "Native American"
+            "Native American",
+            "Hispanic"
           ],
           "values": [
             164,
@@ -25077,8 +25077,8 @@
             "White",
             "Black",
             "Asian/Pacific Islander",
-            "Eastern Indian",
             "Hispanic",
+            "Eastern Indian",
             "Native American"
           ],
           "values": [
@@ -30795,8 +30795,8 @@
             "White",
             "Black",
             "Hispanic",
-            "Asian/Pacific Islander",
             "Native American",
+            "Asian/Pacific Islander",
             "Multi-Racial",
             "Eastern Indian"
           ],
