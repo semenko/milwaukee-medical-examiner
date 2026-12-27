@@ -16940,8 +16940,8 @@
             "White",
             "Black",
             "Asian/Pacific Islander",
-            "Hispanic",
-            "Native American"
+            "Native American",
+            "Hispanic"
           ],
           "values": [
             164,
@@ -23685,8 +23685,8 @@
             "Hispanic",
             "Black",
             "Asian/Pacific Islander",
-            "Native American",
-            "Multi-Racial"
+            "Multi-Racial",
+            "Native American"
           ],
           "values": [
             450,
